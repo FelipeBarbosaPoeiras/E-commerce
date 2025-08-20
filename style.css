@@ -1,0 +1,325 @@
+body {
+    background: #47B3BA;
+    ;
+    background: linear-gradient(180deg, rgba(71, 179, 186, 1) 0%, rgba(32, 81, 84, 1) 50%);
+    margin: 0;
+    height: 100vh;
+}
+
+#logo {
+    margin-top: 1%;
+    margin-left: 1%;
+}
+
+#vestuario {
+    margin-left: 35%;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+#cadastro {
+    margin-left: 5%;
+}
+
+#contato {
+    margin-left: 5%;
+}
+
+#Sobre {
+    margin-left: 5%;
+}
+
+#menu {
+    height: 3vh;
+    width: 2%;
+    margin-left: 1%;
+}
+
+#carrinho {
+    height: 3vh;
+    width: 2%;
+    margin-left: 1%;
+}
+
+#lupa {
+    height: 3vh;
+    width: 2%;
+    margin-left: 12%;
+}
+
+#SALE {
+    text-align: center;
+    margin-top: 15%;
+    font-size: 7vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aliceblue;
+}
+
+#P50off {
+    text-align: center;
+    margin-top: 1%;
+    font-size: 3vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aliceblue;
+}
+
+#tel {
+    font-size: 2vh;
+    color: aliceblue;
+    display: inline;
+    margin-left: 5%;
+}
+
+#email {
+    font-size: 2vh;
+    color: aliceblue;
+    display: inline;
+    margin-top: 3%;
+    margin-left: 5%;
+}
+
+#rodape {
+    margin-top: 2%;
+    margin-left: 30%;
+}
+
+#imgrodape {
+    width: 2%;
+}
+
+#gradeprodutos {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 15%;
+    margin-right: 15%;
+    gap: 10%;
+    margin-bottom: 1%;
+}
+
+.produtos {
+    flex: 1 1 23%;
+    min-width: 250px;
+    min-height: 30vh;
+    background-color: rgb(22, 67, 70);
+    margin-bottom: 3%;
+}
+
+.produtos img {
+    width: 60%;
+    height: 20vh;
+    margin: 15%;
+}
+
+.produtos p {
+    text-align: center;
+    font-size: 1rem;
+    color: white;
+
+}
+
+#RESULTADO{
+    font-size: 1.5rem;
+    margin-left: 13%;
+    display: inline-block;
+}
+
+#btnfiltrar {
+    background-color: #338288;
+    color: white;
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    margin-left: 32%;
+}
+
+#textonos{
+    text-align: left;
+    margin-top: 5%;
+    margin-left: 10%;
+    color: aliceblue;
+}
+
+#produto-carrinho {
+    background-color: #276468;
+    margin-left: 15%;
+    margin-top: 5%;
+    width: 50%;
+    height: 18vh;
+    margin-bottom: 4%;
+    display: inline-block;
+}
+
+#produto-carrinho img {
+    width: 15%;
+    margin-top: 2%;
+    margin-left: 3%;
+    display: inline-block;
+    vertical-align: top;
+
+}
+
+#produto-carrinho p {
+    margin-top: 3%;
+    margin-left: 3%;
+    color: white;
+    font-size: 1.5rem;
+}
+
+#carinho{
+    margin-left: 15%;
+}
+
+#formcontato {
+    margin-left: 10%;
+    width: 30%;
+    height: 20vh;
+    padding: 0;
+}
+
+#dentroformulario {
+    margin-top: 10%;
+    margin-left: 8%;
+    color: aliceblue;
+}
+
+#formcontato p {
+    font-size: 1.5rem;
+    margin-bottom: 1%;
+    color: aliceblue;
+}
+
+#formcontato input {
+    background-color: #1A4245;
+    width: 40%;
+    margin-bottom: 4%;
+}
+
+#btncontato {
+    width: 35%;
+    display: block;
+    height: 6.5vh;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    background-color: #1A4245;
+    font-size: 1.2rem;
+   
+    margin-top: 1%;
+    text-align: center;
+}
+
+#btncontato:hover {
+    background-color: #1A4245;
+}
+
+#textocontato{
+    font-size: 1.5rem;
+    margin-left: 10%;
+    margin-top: 5%;
+    color: aliceblue;
+}
+
+#contato1{
+    text-align: center;
+    margin-top: 5%;
+    color: aliceblue;
+}
+
+#Area-Carrinho {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 5%;
+    margin-top: 5%;
+    width: 80%;
+    margin-bottom: 5%;
+}
+
+#areaproduto-carrinho {
+    width: 60%;
+}
+
+#produto-carrinho {
+    background-color: #1A4245;
+    width: 100%;
+    height: 18vh;
+    margin-bottom: 4%;
+    display: inline-block;
+}
+
+#produto-carrinho img {
+    width: 15%;
+    margin-top: 2%;
+    margin-left: 3%;
+    display: inline-block;
+    vertical-align: top;
+
+}
+
+#produto-carrinho p {
+    margin-top: 3%;
+    margin-left: 3%;
+    color: white;
+    font-size: 1.5rem;
+}
+
+#escrito-carrinho {
+    display: inline-block;
+    width: 80%;
+}
+
+#direita_carrinho {
+    background-color: #1A4245;
+    width: 30%;
+    margin-left: 10%;
+    margin-top: 5%;
+    height: 40vh;
+}
+
+#direita_carrinho p {
+    margin-top: 5%;
+    margin-left: 10%;
+    color: white;
+    font-size: 1.5rem;
+}
+
+#direita_carrinho h2 {
+    margin-top: 5%;
+    color: white;
+    font-weight: 400;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#cep {
+    margin-left: 25%;
+    height: 3vh;
+    width: 50%;
+}
+
+#btncarrinho {
+    display: block;
+    margin-top: 10%;
+    margin-left: 25%;
+    width: 50%;
+    height: 5vh;
+    border-radius: 3px;
+    border: none;
+    color: #253cc0;
+    font-weight: 600;
+    font-size: 1.2rem;
+    background-color: #3568f5;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+#btncarrinho:hover {
+    background-color: #526ec2;
+}
